@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="Thoughtful objects for a slower, more considered home. Shop Nook's curated homewares and everyday essentials.">
+  <title>Nook — Little things, well made</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="announcement">A little something for you — complimentary shipping over $100 <span>✳</span></div>
+  <header class="site-header">
+    <button class="icon-button mobile-menu" aria-label="Open menu" id="menuToggle">☰</button>
+    <a class="brand" href="#home" aria-label="Nook home">nook<span>.</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#shop">Shop all</a><a href="#shop" data-category-link="Living">Living</a><a href="#shop" data-category-link="Kitchen">Kitchen</a><a href="#story">Our story</a><button class="nav-text-button" id="trackOrderOpen">Track an order</button>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-toggle" aria-label="Search products" id="searchToggle"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>
+      <button class="saved-button" id="savedToggle" aria-label="Show saved items">Saved <span id="savedCount">0</span></button>
+      <button class="bag-button" id="bagToggle" aria-label="Open shopping bag">Bag <span class="bag-count" id="bagCount">0</span></button>
+    </div>
+  </header>
+  <div class="search-bar" id="searchBar"><label for="searchInput">Search the collection</label><input id="searchInput" type="search" placeholder="Try ‘ceramic’ or ‘living’"><button id="clearSearch" aria-label="Clear search">×</button></div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy"><p class="eyebrow">A home for the everyday</p><h1>Little things,<br><em>well made.</em></h1><p class="hero-description">Considered pieces for slower mornings, softer landings, and all the little moments in between.</p><a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a><div class="hero-note"><span class="note-star">✳</span><span>Thoughtful by nature.<br>Made to be lived with.</span></div></div>
+      <div class="hero-visual"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=90" alt="Warm, sunlit living room with natural textures"><div class="image-caption">A softer kind of everyday <span>01 / 04</span></div><div class="hero-stamp">GOOD<br>THINGS<br>LIVE HERE</div></div>
+    </section>
+    <section class="ticker" aria-label="Our values"><div>MADE WITH INTENTION <span>✳</span> FOR THE LONG HAUL <span>✳</span> LESS, BUT BETTER <span>✳</span> MADE WITH INTENTION <span>✳</span> FOR THE LONG HAUL <span>✳</span> LESS, BUT BETTER <span>✳</span></div></section>
+    <section class="moment-section section-wrap" aria-labelledby="momentTitle">
+      <div class="section-heading moment-heading"><div><p class="eyebrow">A good place to begin</p><h2 id="momentTitle">Shop by <em>little moments.</em></h2></div><p class="moment-intro">The best things at home have a way of becoming part of your day. Pick a moment and find something to make it feel a little more yours.</p></div>
+      <div class="moment-grid">
+        <button class="moment-card" data-moment="Kitchen"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=850&q=85" alt="A pour-over coffee ritual on a quiet morning"><span class="moment-number">01 / SLOW STARTS</span><span class="moment-card-title">Make room for a better morning.</span><span class="moment-card-copy">Thoughtful pieces for the first cup, a favorite breakfast, and a few minutes to yourself.</span><span class="moment-link">Explore kitchen <b>↗</b></span></button>
+        <button class="moment-card" data-moment="Living"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=850&q=85" alt="Soft, natural textures in a relaxed living room"><span class="moment-number">02 / SLOW EVENINGS</span><span class="moment-card-title">Come home to softer things.</span><span class="moment-card-copy">Natural textures and useful details that help a room feel calm, comfortable, and lived in.</span><span class="moment-link">Explore living <b>↗</b></span></button>
+        <button class="moment-card" data-moment="Decor"><img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=850&q=85" alt="A sculptural glass vase styled simply at home"><span class="moment-number">03 / SMALL GESTURES</span><span class="moment-card-title">Find a little something to give.</span><span class="moment-card-copy">Considered, useful gifts for new homes, thank-yous, and the people who make your days better.</span><span class="moment-link">Explore thoughtful finds <b>↗</b></span></button>
+      </div>
+    </section>
+    <section class="collection section-wrap" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">The good stuff</p><h2>Objects for <em>every day.</em></h2></div><a class="text-link" href="#shop" id="viewAll">View all <span>↗</span></a></div>
+      <div class="collection-controls"><div class="filters" id="filters" role="group" aria-label="Filter products by category"></div><div class="sort-wrap"><label for="sortSelect">Sort by</label><select id="sortSelect"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="rating">Top rated</option><option value="name">Name</option></select></div></div>
+      <div class="advanced-filters"><label class="price-filter">Up to <select id="priceFilter" aria-label="Maximum price"><option value="999">Any price</option><option value="30">$30</option><option value="50">$50</option><option value="100">$100</option></select></label><label class="stock-filter"><input type="checkbox" id="stockFilter"> In stock only</label><button id="savedFilter" class="saved-filter">♡ Saved items</button><button id="clearFilters" class="clear-filters">Clear filters</button></div>
+      <p class="results-count" id="resultsCount" aria-live="polite"></p>
+      <div class="product-grid" id="productGrid" aria-live="polite"><div class="loading-state">Gathering the good things…</div></div>
+      <p class="catalog-note">Product details include materials, dimensions, care notes, and current availability so you can choose with confidence. Ratings and reviews shown here are sample storefront content.</p>
+    </section>
+    <section class="material-note"><div class="material-note-image"><img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1100&q=85" alt="Handmade ceramic pieces in a maker's studio"></div><div class="material-note-copy"><p class="eyebrow">A little more behind the object</p><h2>Good design should tell you <em>what it’s made of.</em></h2><p>Stoneware brings a reassuring weight to the everyday. Linen softens with use. Solid wood carries its own grain and character. We include material and care details with each piece so you know what you’re bringing home—and how to look after it.</p><a href="#shop" class="button button-dark">Explore the collection <span>↗</span></a></div></section>
+    <section class="quote-band" id="story"><div class="quote-mark">“</div><blockquote>We believe a home is made in the little moments.<br><em>Let’s make them count.</em></blockquote><p>— THE NOOK POINT OF VIEW</p></section>
+    <section class="values section-wrap"><article><span>01</span><h3>Made to last</h3><p>Well-made, useful things that earn their place in your home.</p></article><article><span>02</span><h3>Thoughtfully sourced</h3><p>Good materials, small makers, and considered details.</p></article><article><span>03</span><h3>Better, together</h3><p>Every order is packed with care and shipped plastic-free.</p></article></section>
+    <section class="newsletter"><div><p class="eyebrow">A note from Nook</p><h2>Good things, <em>occasionally.</em></h2><p>New finds, small stories, and 10% off your first order.</p></div><form id="newsletterForm"><label class="sr-only" for="newsletterEmail">Your email address</label><input id="newsletterEmail" type="email" required placeholder="Your email address"><button type="submit" class="button button-dark">Count me in ↗</button></form><span class="newsletter-message" id="newsletterMessage" role="status"></span></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#home">nook<span>.</span></a><p>Little things, well made.</p><div><a href="#shop">Shop</a><a href="#story">Our story</a><a href="mailto:hello@nook.example">Get in touch</a></div><small>© 2026 Nook Home. Made for everyday living.</small></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true"><div class="drawer-header"><div><p class="eyebrow">Your little collection</p><h2>Your bag <span id="drawerItemCount"></span></h2></div><button class="close-button" id="closeDrawer" aria-label="Close bag">×</button></div><div class="shipping-progress" id="shippingProgress"></div><div class="cart-items" id="cartItems"></div><div class="drawer-footer" id="drawerFooter"></div></aside>
+  <dialog class="product-dialog" id="productDialog"><button class="close-button dialog-close" id="closeProduct" aria-label="Close product details">×</button><div id="productDetail"></div></dialog>
+  <dialog class="checkout-dialog" id="checkoutDialog"><div class="checkout-shell"><div class="checkout-top"><a class="brand" href="#home">nook<span>.</span></a><button class="close-button" id="closeCheckout" aria-label="Close checkout">×</button></div><div class="checkout-content" id="checkoutContent"></div></div></dialog>
+  <dialog class="track-dialog" id="trackDialog"><button class="close-button track-close" id="closeTrack" aria-label="Close order lookup">×</button><section class="track-content"><p class="eyebrow">A little update</p><h2>Find your order.</h2><p>Enter the order number from your confirmation and the email used at checkout.</p><form id="trackForm"><label for="trackNumber">Order number</label><input id="trackNumber" name="orderNumber" required placeholder="NK-12345678"><label for="trackEmail">Email address</label><input id="trackEmail" name="email" type="email" required placeholder="you@example.com"><p id="trackError" role="alert"></p><button class="button button-dark" type="submit">Look up order ↗</button></form><div id="trackResult"></div></section></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
